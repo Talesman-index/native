@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Détails Chambre | Native Hotels</title>
+    <link rel="stylesheet" href="./style.css">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+    <!-- Lenis Smooth Scroll (Framer/Webflow Style) -->
+    <script src="https://unpkg.com/lenis@1.1.20/dist/lenis.min.js"></script>
+</head>
+<body class="room-detail-page">
+    <div class="menu-overlay">
+        <div class="menu-overlay-inner">
+            <div class="menu-close">
+                <div class="menu-icon"></div>
+                <span class="menu-label">Fermer</span>
+            </div>
+            <nav class="menu-nav">
+                <ul>
+                    <li><a href="/">Accueil</a></li>
+                    <li><a href="/villas.html">Villas</a></li>
+                    <li><a href="#">Expériences</a></li>
+                    <li><a href="#">Événements</a></li>
+                    <li><a href="#">Galerie</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="menu-footer">
+                <div class="menu-footer-item">
+                    <i data-lucide="map-pin" style="width: 16px; height: 16px;"></i>
+                    <span>Native Hotels, Ouidah &mdash; Bénin</span>
+                </div>
+                <div class="menu-footer-divider"></div>
+                <div class="menu-footer-item">
+                    <i data-lucide="phone" style="width: 16px; height: 16px;"></i>
+                    <span>+229 01 52 60 46 46</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    <header id="main-header" class="header-detail">
+        <div style="display: flex; align-items: center; gap: 60px;">
+            <div class="header-left">
+                <div class="menu-icon"></div>
+                <span class="menu-label">Menu</span>
+            </div>
+            <div class="logo">
+                <a href="/"><img src="/images/logo.svg" alt="Native Hotels Logo"></a>
+            </div>
+        </div>
+        <div class="header-right">
+            <a href="/villas.html">Villas</a>
+            <div class="dropdown">
+                <a href="#">Expériences</a>
+                <div class="dropdown-content">
+                    <p class="dropdown-text">Explorer autrement le Bénin, entre mémoire, nature et silence.</p>
+                    <a href="#">Ouidah</a>
+                    <a href="#">Meko</a>
+                    <a href="#">Tokpa-Dome</a>
+                </div>
+            </div>
+            <a href="#">Événements</a>
+            <a href="#" class="btn-pill">Réserver <i data-lucide="arrow-right" style="width: 16px;"></i></a>
+        </div>
+    </header>
+
+    <main id="room-content">
+        <!-- Terrace Hero Section -->
+        <section class="terrace-hero reveal">
+            <div class="container">
+                <div class="terrace-detail-header">
+                    <div>
+                        <span id="v-name-label" class="terrace-tag">-</span>
+                        <h1 id="r-title" class="terrace-title">-</h1>
+                    </div>
+                    <a href="#" class="btn-terrace-book">VÉRIFIER LA DISPONIBILITÉ <i data-lucide="arrow-right"></i></a>
+                </div>
+                
+                <div class="terrace-gallery">
+                    <div class="terrace-main-wrapper">
+                        <img id="r-img-1" src="" alt="" class="terrace-main-img">
+                    </div>
+                    <div id="r-sub-grid" class="terrace-sub-grid">
+                        <div class="side-img-wrapper"><img id="r-img-2" src="" alt="" class="terrace-sub-img"></div>
+                        <div class="side-img-wrapper"><img id="r-img-3" src="" alt="" class="terrace-sub-img"></div>
+                        <div class="side-img-wrapper"><img id="r-img-4" src="" alt="" class="terrace-sub-img"></div>
+                        <div class="side-img-wrapper"><img id="r-img-5" src="" alt="" class="terrace-sub-img"></div>
+                    </div>
+                </div>
+                
+                <div class="terrace-meta-bar">
+                    <div class="terrace-meta-items">
+                        <div class="terrace-meta-item">
+                            <div class="terrace-icon-circle"><i data-lucide="user"></i></div>
+                            <span id="r-cap" class="terrace-meta-text">-</span>
+                        </div>
+                        <div class="terrace-meta-item">
+                            <div class="terrace-icon-circle"><i data-lucide="maximize"></i></div>
+                            <span id="r-size" class="terrace-meta-text">-</span>
+                        </div>
+                        <div class="terrace-meta-item">
+                            <div class="terrace-icon-circle"><i data-lucide="bed"></i></div>
+                            <span id="r-beds" class="terrace-meta-text">-</span>
+                        </div>
+                    </div>
+                    <p id="r-description" class="terrace-description">Chargement de la description...</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Room Amenities -->
+        <section class="villa-amenities reveal">
+            <div class="container">
+                <h2 class="section-title-centered">Équipements</h2>
+                <div id="r-amenities-grid" class="villa-amenities-grid">
+                    <!-- Populated by script -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Other Rooms in this Villa -->
+        <section class="other-villas reveal">
+            <div class="container">
+                <h2 class="section-title">Autres catégories</h2>
+                <div id="other-rooms-grid" class="rooms-staggered-grid">
+                    <!-- Populated by script -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-brand">Native Hotels</div>
+        <div class="footer-grid">
+            <div>
+                <p class="footer-col-title">Pages</p>
+                <div class="footer-links">
+                    <a href="/" class="footer-link-item">Accueil</a>
+                    <a href="/villas.html" class="footer-link-item">Villas</a>
+                    <a href="#" class="footer-link-item">Expériences</a>
+                    <a href="#" class="footer-link-item">Événements</a>
+                    <a href="#" class="footer-link-item">Galerie</a>
+                    <a href="#" class="footer-link-item">Contact</a>
+                    <a href="tel:+2290152604646" class="footer-link-item">+229 01 52 60 46 46</a>
+                </div>
+            </div>
+            <div>
+                <p class="footer-col-title">Autres Pages</p>
+                <div class="footer-links">
+                    <a href="#" class="footer-link-item">Équipements</a>
+                    <a href="#" class="footer-link-item">Gastronomie</a>
+                    <a href="#" class="footer-link-item">Tokpa-Domé</a>
+                    <a href="#" class="footer-link-item">Meko</a>
+                    <a href="#" class="footer-link-item">Réservation</a>
+                </div>
+            </div>
+            <div class="footer-social">
+                <p class="footer-col-title">Réseaux</p>
+                <div class="footer-social-icons">
+                    <a href="#" aria-label="Facebook">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                    </a>
+                    <a href="#" aria-label="Instagram">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+                    </a>
+                    <a href="#" aria-label="TikTok">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="footer-bottom-copy">&copy; 2025 Native Hotels</div>
+            <div class="footer-bottom-logo"><img src="/images/logo.svg" alt="Native Hotels"></div>
+            <div class="footer-bottom-links">
+                <a href="#">Mentions légales</a>
+                <a href="#">Politique de confidentialité</a>
+            </div>
+        </div>
+    </footer>
+
+    <script type="module" src="./main.js"></script>
+    <script type="module">
+        import { villaData } from './villas-data.js';
+
+        const params = new URLSearchParams(window.location.search);
+        const vId = params.get('v');
+        const rId = params.get('r');
+        
+        const villa = villaData[vId];
+        const room = villa?.rooms.find(r => r.id === rId);
+
+        if (villa && room) {
+            document.title = `${room.title} | ${villa.title} | Native Hotels`;
+            document.getElementById('v-name-label').textContent = villa.title.toUpperCase();
+            document.getElementById('r-title').textContent = room.title;
+            document.getElementById('r-description').textContent = room.desc;
+            document.getElementById('r-cap').textContent = room.cap;
+            document.getElementById('r-size').textContent = room.size;
+            document.getElementById('r-beds').textContent = room.beds;
+
+            // Gallery
+            for (let i = 0; i < 5; i++) {
+                const img = document.getElementById(`r-img-${i+1}`);
+                if (img && room.images[i]) img.src = room.images[i];
+            }
+
+            // Amenities
+            const amenGrid = document.getElementById('r-amenities-grid');
+            const allAmenities = {
+                'wind': 'Climatisation',
+                'wifi': 'Wi-Fi Gratuit',
+                'coffee': 'Machine à café',
+                'utensils': 'Petit-déjeuner',
+                'bath': 'Articles de toilette',
+                'tv': 'Télévision HD',
+                'shield-check': 'Coffre-fort',
+                'waves': 'Piscine',
+                'armchair': 'Salon privé',
+                'refrigerator': 'Mini-bar',
+                'chef-hat': 'Service de chambre'
+            };
+
+            if (amenGrid && room.amenities) {
+                room.amenities.forEach(key => {
+                    const label = allAmenities[key] || key;
+                    amenGrid.innerHTML += `<div class="villa-amenity-item"><i data-lucide="${key}"></i> ${label}</div>`;
+                });
+                if (window.lucide) window.lucide.createIcons();
+            }
+
+            // Other rooms in the SAME villa
+            const otherRooms = villa.rooms.filter(r => r.id !== rId);
+            const otherGrid = document.getElementById('other-rooms-grid');
+            if (otherGrid && otherRooms.length > 0) {
+                otherRooms.forEach((r, idx) => {
+                    otherGrid.innerHTML += `
+                        <div class="room-item ${idx % 2 === 1 ? 'room-item--right' : 'room-item--left'}">
+                            <a href="/room-detail.html?v=${vId}&r=${r.id}" class="room-link">
+                                <div class="room-image-wrapper">
+                                    <img src="${r.images[0]}" alt="${r.title}">
+                                    <div class="room-overlay">
+                                        <span class="view-btn">DÉCOUVRIR &nbsp;<i data-lucide="arrow-right" style="width:16px;"></i></span>
+                                    </div>
+                                </div>
+                            </a>
+                            <div class="room-info">
+                                <h3 class="room-name">${r.title.toUpperCase()}</h3>
+                            </div>
+                        </div>
+                    `;
+                });
+                if (window.lucide) window.lucide.createIcons();
+            } else if (otherGrid) {
+                // If only one room, hide or show rooms from OTHER villas
+                document.querySelector('.other-villas').style.display = 'none';
+            }
+        }
+    </script>
+</body>
+</html>

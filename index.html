@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Native Hotels | Ouidah, Benin</title>
+    <link rel="stylesheet" href="./style.css?v=1.1">
+    <!-- Lucide Icons for premium feel -->
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+    <!-- Lenis Smooth Scroll (Framer/Webflow Style) -->
+    <script src="https://unpkg.com/lenis@1.1.20/dist/lenis.min.js"></script>
+</head>
+<body class="home-page">
+    <!-- PRELOADER (Terrace Style) -->
+    <div class="home-load_component">
+        <div class="load-line"></div>
+        <div class="load-line"></div>
+        <div class="load-line"></div>
+        
+        <div class="load_content-wrap">
+            <div class="load_logo">
+                <img src="/images/logo-symbol.png" alt="Logo">
+            </div>
+            <div class="load_number">
+                <span id="load-percent">0</span>%
+            </div>
+        </div>
+    </div>
+
+    <div class="menu-overlay">
+        <div class="menu-overlay-inner">
+            <div class="menu-close">
+                <div class="menu-icon"></div>
+                <span class="menu-label">Fermer</span>
+            </div>
+
+            <nav class="menu-nav">
+                <ul>
+                    <li><a href="/">Accueil</a></li>
+                    <li><a href="/villas.html">Villas</a></li>
+                    <li><a href="#">Expériences</a></li>
+                    <li><a href="#">Événements</a></li>
+                    <li><a href="#">Galerie</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="menu-footer">
+                <div class="menu-footer-item">
+                    <i data-lucide="map-pin" style="width: 16px; height: 16px;"></i>
+                    <span>Native Hotels, Ouidah &mdash; Bénin</span>
+                </div>
+                <div class="menu-footer-divider"></div>
+                <div class="menu-footer-item">
+                    <i data-lucide="phone" style="width: 16px; height: 16px;"></i>
+                    <span>+229 01 52 60 46 46</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <header id="main-header">
+        <div style="display: flex; align-items: center; gap: 60px;">
+            <div class="header-left">
+                <div class="menu-icon"></div>
+                <span class="menu-label">Menu</span>
+            </div>
+            <div class="logo">
+                <a href="/"><img src="/images/logo.svg" alt="Native Hotels Logo"></a>
+            </div>
+        </div>
+        <div class="header-right">
+            <a href="/villas.html">Villas</a>
+            <div class="dropdown">
+                <a href="#">Expériences</a>
+                <div class="dropdown-content">
+                    <p class="dropdown-text">Explorer autrement le Bénin, entre mémoire, nature et silence.</p>
+                    <a href="#">Ouidah</a>
+                    <a href="#">Meko</a>
+                    <a href="#">Tokpa-Dome</a>
+                </div>
+            </div>
+            <a href="#">Événements</a>
+            <a href="#" class="btn-pill">Réserver <i data-lucide="arrow-right" style="width: 16px;"></i></a>
+        </div>
+    </header>
+
+    <main>
+        <!-- HERO CAROUSEL -->
+        <section class="hero">
+            <div class="hero-slide active" style="background-image: url('/images/IMG_0318.avif');"></div>
+            <div class="hero-slide" style="background-image: url('/images/scroll_img.avif');"></div>
+            <div class="hero-slide" style="background-image: url('/images/spa.avif');"></div>
+            <div class="hero-slide" style="background-image: url('/images/piscines.jpeg');"></div>
+
+            <div class="hero-content">
+                <p class="reveal">Ouidah, Bénin</p>
+                <h1 class="reveal" style="font-family: var(--font-serif); font-size: 10vw;">Native<br>Hotels</h1>
+                <p class="baseline reveal">Un lieu où le temps ralentit</p>
+            </div>
+            <div class="hero-progress">
+                <div class="progress-bar active"></div>
+                <div class="progress-bar"></div>
+                <div class="progress-bar"></div>
+                <div class="progress-bar"></div>
+            </div>
+        </section>
+
+        <!-- INTRO SECTION (Dark Green) -->
+        <section class="section-intro reveal" id="trigger-stats">
+            <!-- Decorative Background Elements -->
+            <div class="intro-bg-glow"></div>
+            <div class="intro-blob blob-1"></div>
+            <div class="intro-blob blob-2"></div>
+
+            <div class="container" style="position: relative; z-index: 2;">
+                <div style="margin-bottom: 30px;"><img src="/images/logo-symbol.png" alt="Native Hotels Symbol" style="width: 72px; height: 72px; object-fit: contain;"></div>
+                <p style="text-transform: uppercase; letter-spacing: 0.3em; font-size: 0.7rem; margin-bottom: 20px; opacity: 0.6;">Notre Hôtel</p>
+                <h2 style="font-size: 3rem; max-width: 800px; margin: 0 auto; line-height: 1.2;">
+                    Native Hotels est un refuge entre histoire, nature et architecture, conçu pour ralentir et vivre autrement.
+                </h2>
+                <div class="intro-stats">
+                    <div class="intro-stat-item" style="--delay: 0.1s;">
+                        <div class="stat-icon-wrap" data-magnetic>
+                            <i data-lucide="home"></i>
+                        </div>
+                        <h4><span class="stat-number" data-count="3">0</span> Villas</h4>
+                        <p style="font-size: 0.8rem; margin-top: 6px;">Chambres, suites & bungalows</p>
+                    </div>
+                    <div class="intro-stat-item" style="--delay: 0.2s;">
+                        <div class="stat-icon-wrap" data-magnetic>
+                            <i data-lucide="compass"></i>
+                        </div>
+                        <h4><span class="stat-number" data-count="2">0</span> Sites</h4>
+                        <p style="font-size: 0.8rem; margin-top: 6px;">Tokpa-Domé & Meko</p>
+                    </div>
+                    <div class="intro-stat-item" style="--delay: 0.3s;">
+                        <div class="stat-icon-wrap" data-magnetic>
+                            <i data-lucide="map"></i>
+                        </div>
+                        <h4>Tourisme</h4>
+                        <p style="font-size: 0.8rem; margin-top: 6px;">Bénin, Afrique de l’Ouest</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- IMMERSIVE SCROLL-ZOOM GALLERY -->
+        <section class="about-scroll-section reveal">
+            <div class="scroll-sticky-wrapper">
+                <div class="scroll-content-container">
+                    <div class="scroll-text-above">
+                        <p class="scroll-tag">Notre Histoire</p>
+                        <h2 class="scroll-title">L'harmonie du silence</h2>
+                        <p class="scroll-subtitle">Découvrez une architecture qui respire la paix, inspirée par les traditions locales et le luxe discret.</p>
+                    </div>
+                    
+                    <div class="immersive-zoom-box">
+                        <img src="/images/scroll_img.avif" alt="Immersive Experience" class="immersive-main-img">
+                        <img src="/images/IMG_1698.avif" alt="Detail" class="editorial-img editorial-left">
+                        <img src="/images/IMG_9810.avif" alt="View" class="editorial-img editorial-right">
+                    </div>
+
+                    <div class="scroll-text-below">
+                         <a href="#" class="btn-pill-dark">À PROPOS DE NOUS &nbsp;&rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- DÉCOUVRIR OUIDAH SECTION -->
+        <section class="discover-ouidah reveal">
+            <div class="container">
+                <div class="discover-header">
+                    <div style="display: flex; justify-content: space-between; align-items: flex-end;">
+                        <div>
+                            <h2 class="section-title">Découvrir Ouidah</h2>
+                            <p class="section-subtitle">Native Hotels est votre point de départ privilégié pour aller à la découverte de cette ville hors du commun.</p>
+                        </div>
+                        <div class="discover-nav">
+                            <button class="nav-btn prev" id="discover-prev"><i data-lucide="chevron-left"></i></button>
+                            <button class="nav-btn next" id="discover-next"><i data-lucide="chevron-right"></i></button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="discover-slider-container">
+                    <div class="discover-grid">
+                        <!-- Basilique -->
+                        <div class="discover-card">
+                            <div class="discover-card-img">
+                                <img src="/images/ouidah/basilique.png" alt="La Basilique">
+                            </div>
+                            <div class="discover-card-content">
+                                <h3>LA BASILIQUE</h3>
+                                <p>La Basilique de l'Immaculée Conception, principal lieu de culte catholique de Ouidah, construite par Mgr Dartois.</p>
+                                <a href="#" class="btn-discover">Découvrir</a>
+                            </div>
+                        </div>
+                        <!-- Place Tchatcha -->
+                        <div class="discover-card">
+                            <div class="discover-card-img">
+                                <img src="/images/ouidah/tchatcha.png" alt="Place Tchatcha">
+                            </div>
+                            <div class="discover-card-content">
+                                <h3>PLACE TCHATCHA</h3>
+                                <p>Lieu historique situé à Tovè II, dans l'arrondissement de Ouidah, riche en culture et traditions locales.</p>
+                                <a href="#" class="btn-discover">Découvrir</a>
+                            </div>
+                        </div>
+                        <!-- Forêt Sacrée -->
+                        <div class="discover-card">
+                            <div class="discover-card-img">
+                                <img src="/images/ouidah/foret.png" alt="Forêt Sacrée">
+                            </div>
+                            <div class="discover-card-content">
+                                <h3>FORÊT SACRÉE</h3>
+                                <p>Lieu spirituel majeur du culte vaudou, symboles religieux parmi la végétation.</p>
+                                <a href="#" class="btn-discover">Découvrir</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ROOMS SECTION (Staggered Grid) -->
+        <section class="rooms reveal" style="background: #fdfcfb; padding: var(--spacing-section) 0;">
+            <div class="container">
+                <div class="rooms-header">
+                    <h2 class="rooms-title">Nos villas</h2>
+                </div>
+                <div class="rooms-staggered-grid">
+                    <!-- Villa 1: Saint-Georges -->
+                    <div class="room-item room-item--left">
+                        <a href="/villa-detail.html?v=st-georges" class="room-link">
+                            <div class="room-image-wrapper">
+                                <img src="/images/villa%20st-Georges/VILLA%20Saint-Georges.avif" alt="Villa Saint-Georges">
+                                <div class="room-overlay">
+                                    <span class="view-btn">VOIR LA VILLA &nbsp;&rarr;</span>
+                                </div>
+                            </div>
+                        </a>
+                        <div class="room-info">
+                            <div class="room-info-top">
+                                <h3 class="room-name">Saint-Georges</h3>
+                                <div class="room-capacity">
+                                    <i data-lucide="bed"></i> <span>3 chambres</span>
+                                </div>
+                            </div>
+                            <p class="room-description">Une villa d'exception avec piscine privée et vue imprenable sur la nature sauvage.</p>
+                        </div>
+                    </div>
+
+                    <!-- Villa 2: Villa RCC -->
+                    <div class="room-item room-item--right">
+                        <a href="/villa-detail.html?v=rcc" class="room-link">
+                            <div class="room-image-wrapper">
+                                <img src="/images/villa%20rcc/Frame%2020.avif" alt="Villa RCC">
+                                <div class="room-overlay">
+                                    <span class="view-btn">VOIR LA VILLA &nbsp;&rarr;</span>
+                                </div>
+                            </div>
+                        </a>
+                        <div class="room-info">
+                            <div class="room-info-top">
+                                <h3 class="room-name">Villa RCC</h3>
+                                <div class="room-capacity">
+                                    <i data-lucide="bed"></i> <span>2 chambres</span>
+                                </div>
+                            </div>
+                            <p class="room-description">Design moderne et confort absolu au cœur d'une palmeraie millénaire.</p>
+                        </div>
+                    </div>
+
+                    <!-- Villa 3: Villa BCC -->
+                    <div class="room-item room-item--left room-item--lower">
+                        <a href="/villa-detail.html?v=bcc" class="room-link">
+                            <div class="room-image-wrapper">
+                                <img src="/images/%20villa%20bcc/VILLA%20BCC.jpeg" alt="Villa BCC">
+                                <div class="room-overlay">
+                                    <span class="view-btn">VOIR LA VILLA &nbsp;&rarr;</span>
+                                </div>
+                            </div>
+                        </a>
+                        <div class="room-info">
+                            <div class="room-info-top">
+                                <h3 class="room-name">Villa BCC</h3>
+                                <div class="room-capacity">
+                                    <i data-lucide="bed"></i> <span>2 chambres</span>
+                                </div>
+                            </div>
+                            <p class="room-description">Luxe discret et sérénité totale pour une évasion hors du temps.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3-PANEL GALLERY -->
+        <section class="triptych-gallery">
+            <div class="triptych-panel triptych-side">
+                <img src="/images/IMG_1888.avif" alt="Galerie Native Hotels">
+            </div>
+            <div class="triptych-panel triptych-center">
+                <img src="/images/piscines.jpeg" alt="Galerie Native Hotels">
+                <div class="triptych-overlay">
+                    <h2>Galerie</h2>
+                    <a href="#" class="btn-pill-dark">Voir &nbsp;&rarr;</a>
+                </div>
+            </div>
+            <div class="triptych-panel triptych-side">
+                <img src="/images/IMG_9810.avif" alt="Galerie Native Hotels">
+            </div>
+        </section>
+
+        <!-- AMENITIES (Beige) -->
+        <section class="amenities reveal" style="background: var(--color-bg);">
+            <div class="container">
+                <h2 style="font-size: 4rem; text-align: center;">Équipements de l'hôtel</h2>
+                <div class="amenities-grid">
+                    <div class="amenity-item"><i data-lucide="waves"></i><span>Espace Détente</span></div>
+                    <div class="amenity-item"><i data-lucide="wifi"></i><span>Wi-Fi Rapide</span></div>
+                    <div class="amenity-item"><i data-lucide="utensils"></i><span>Restaurant</span></div>
+                    <div class="amenity-item"><i data-lucide="clock"></i><span>Réception 24/7</span></div>
+                    <div class="amenity-item"><i data-lucide="car"></i><span>Service Taxi</span></div>
+                    <div class="amenity-item"><i data-lucide="droplets"></i><span>Piscine</span></div>
+                    <div class="amenity-item"><i data-lucide="flower-2"></i><span>Spa</span></div>
+                    <div class="amenity-item"><i data-lucide="concierge-bell"></i><span>Service Chambre</span></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SITES / ARCHED CARDS (Dark Green) -->
+        <section class="dining-section reveal" style="background: var(--color-accent); color: #fff;">
+            <div class="container">
+                <p style="text-transform: uppercase; letter-spacing: 0.3em; font-size: 0.7rem; margin-bottom: 15px; color: var(--color-gold);">2 Sites</p>
+                <h2 style="font-size: 4rem; margin-bottom: 10px;">Explorer<br>autrement</h2>
+                <p style="margin-bottom: 60px; opacity: 0.6;">Deux sites immersifs au cœur du Bénin.</p>
+                <div class="arched-grid">
+                    <a href="#" class="arched-card">
+                        <img src="/images/bungalow3.avif" alt="Tokpa-Domé">
+                        <div class="arched-content">
+                            <h3>Tokpa-Domé</h3>
+                            <p style="opacity: 0.7;">Mémoire & architecture</p>
+                        </div>
+                    </a>
+                    <a href="#" class="arched-card">
+                        <img src="/images/IMG_9810.avif" alt="Meko">
+                        <div class="arched-content">
+                            <h3>Meko</h3>
+                            <p style="opacity: 0.7;">Nature & contemplation</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- FINAL CONTACT (Beige) -->
+        <section class="final-contact reveal" style="background: var(--color-bg); padding: 100px 0; text-align: center;">
+            <div class="container">
+                <div style="margin-bottom: 30px;"><img src="/icons/hotels.svg" alt="Native Hotels" style="width: 48px; height: 48px; filter: invert(72%) sepia(48%) saturate(396%) hue-rotate(4deg) brightness(95%) contrast(87%);"></div>
+                <h2 style="font-size: 3rem; margin-bottom: 20px;">Réservez votre<br>Expérience Native</h2>
+                <a href="#" class="btn btn-cta" style="padding: 15px 50px;">Réserver</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- PRE-FOOTER BOOKING CTA -->
+    <section class="booking-cta reveal">
+        <div class="booking-cta-left">
+            <h2>Réservez<br>votre séjour<br>avec nous</h2>
+            <p class="booking-cta-sub">Et vivez autrement</p>
+        </div>
+        <div class="booking-cta-center">
+            <img src="/images/palmier.png" alt="Palmier" class="booking-cta-ornament">
+            <img src="/images/IMG_0318.avif" alt="Native Hotels">
+        </div>
+        <div class="booking-cta-right">
+            <a href="#" class="btn-book-now">Réserver <i data-lucide="arrow-right" style="width:16px;"></i></a>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <div class="footer-brand">Native Hotels</div>
+
+        <div class="footer-grid">
+            <!-- Pages -->
+            <div>
+                <p class="footer-col-title">Pages</p>
+                <div class="footer-links" style="grid-template-columns: 1fr;">
+                    <a href="/" class="footer-link-item">Accueil</a>
+                    <a href="/villas.html" class="footer-link-item">Villas</a>
+                    <a href="#" class="footer-link-item">Expériences</a>
+                    <a href="#" class="footer-link-item">Événements</a>
+                    <a href="#" class="footer-link-item">Galerie</a>
+                    <a href="#" class="footer-link-item">Contact</a>
+                    <a href="tel:+2290152604646" class="footer-link-item">+229 01 52 60 46 46</a>
+                </div>
+            </div>
+
+            <!-- Other Pages -->
+            <div>
+                <p class="footer-col-title">Autres Pages</p>
+                <div class="footer-links" style="grid-template-columns: 1fr;">
+                    <a href="#" class="footer-link-item">Équipements</a>
+                    <a href="#" class="footer-link-item">Gastronomie</a>
+                    <a href="#" class="footer-link-item">Tokpa-Domé</a>
+                    <a href="#" class="footer-link-item">Meko</a>
+                    <a href="#" class="footer-link-item">Réservation</a>
+                </div>
+            </div>
+
+            <!-- Social -->
+            <div class="footer-social">
+                <p class="footer-col-title">Réseaux</p>
+                <div class="footer-social-icons">
+                    <a href="#" aria-label="Facebook">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                    </a>
+                    <a href="#" aria-label="Instagram">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+                    </a>
+                    <a href="#" aria-label="TikTok">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="footer-bottom-copy">&copy; 2025 Native Hotels</div>
+            <div class="footer-bottom-logo">
+                <img src="/images/logo.svg" alt="Native Hotels">
+            </div>
+            <div class="footer-bottom-links">
+                <a href="#">Mentions légales</a>
+                <a href="#">Politique de confidentialité</a>
+            </div>
+        </div>
+    </footer>
+
+    <script type="module" src="./main.js?v=1.1"></script>
+</body>
+</html>
